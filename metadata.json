@@ -1,0 +1,5 @@
+{
+  "name": "Facial Resemblance Analyzer",
+  "description": "An application that analyzes two uploaded images of individuals and calculates their facial resemblance percentage using the Gemini API.",
+  "requestFramePermissions": []
+}
